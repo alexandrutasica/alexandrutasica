@@ -6,11 +6,6 @@ I am a highly skilled React Fullstack freelancer / consultant with over 8 years 
 
 .
 
-✏️ 𝐓𝐞𝐜𝐡 𝐖𝐫𝐢𝐭𝐞𝐫 at the tech blog 𝐇𝐚𝐜𝐤𝐞𝐫𝐍𝐨𝐨𝐧, a leading resource for any developer
-⚛️ Contributed to modern frameworks like React.JS and Next.JS
-
-.
-
 
 🛠️ **𝐀𝐛𝐨𝐮𝐭 𝐦𝐲 𝐬𝐤𝐢𝐥𝐥𝐬:**
 
